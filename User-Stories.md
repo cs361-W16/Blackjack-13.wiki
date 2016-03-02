@@ -9,6 +9,11 @@ Confirmation: When the user begins the game, they will place a bet and have two 
 **Trevor**
 
 **Tanner**
+_Card:_ As a user, I want to be able to Stand so that I don't go over 21.
+
+_Conversation:_ When a user stands they will be able to wait for the dealer to follow suit. The dealer will then with stand or hit until they are over 16 points total. Standing ends the users turn for that hand.
+
+_Confirmation:_The user will only be able to stand if they are below 21 and have at least two cards. If the user has split they must hit at least once to go up to 2 cards per "hand." The user will be defined as standing when they have less than 21 points, more than 1 card, and all of their hands follow this procedure. 
 
 **Jacob:**
 
