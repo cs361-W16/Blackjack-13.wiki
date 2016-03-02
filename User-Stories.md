@@ -1,4 +1,5 @@
 Vas
+
 Card: As a user, I want to be able to place bets at the beginning of every round. 
 
 Conversation: The user will have a bank account with their balance. They will have the option to bet 5, 10, 25, or 50 at the start of every round. If the user runs out of money they lose the game. 
