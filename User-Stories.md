@@ -1,10 +1,10 @@
 **Vas**
 
-Card: As a user, I want to be able to place bets at the beginning of every round. 
+Card: As a user, I want cards to be dealt to me when I choose so that I can reach 21. 
 
-Conversation: The user will have a bank account with their balance. They will have the option to bet 5, 10, 25, or 50 at the start of every round. If the user runs out of money they lose the game. 
+Conversation: After placing a bet, the user will be decide to hit or stand. If the user decides to hit, then an additional card should be dealt to the user. The dealer will also have cards dealt into their hand. 
 
-Confirmation: The user begins the game. They are presented with four bet tokens to click on. The amounts are 5, 10, 25, 50. Each will bet the amount written on it when clicked. And alert will appear if they bank account runs out of money. 
+Confirmation: When the user begins the game, they will place a bet and have two cards dealt to them. They can then decide if the risk of busting is worth the benefit they could gain from being dealt another card. If they want another card dealt to them, they click on hit. 
 
 **Trevor**
 
