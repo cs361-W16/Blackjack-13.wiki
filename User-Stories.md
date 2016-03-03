@@ -8,6 +8,15 @@ Confirmation: When the user begins the game, they will place a bet and have two 
 
 **Trevor**
 
+_Card:_
+As a user, I want to be able to Hit so that I can be dealt cards that get me closer to 21.
+
+_Conversation:_
+After the initial cards have been dealt the player will be given the option to Hit. So long as the player does not have more than 21, they can can continue to be dealt cards in an attempt to get closer to 21. If the player has gone over 21 then they automatically lose that round.
+
+_Confirmation:_
+After the initial cards have been dealt a button will appear to let the player Hit. It will deal them one card which will show up on the table. If the player's hand goes over 21 then the round is immediately lost. The player can continue to Hit until they go over 21 or decide to stand.
+
 **Tanner**
 _Card:_ As a user, I want to be able to Stand so that I don't go over 21.
 
