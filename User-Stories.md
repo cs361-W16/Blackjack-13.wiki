@@ -2,7 +2,7 @@
 
 Card: As a user, I want two cards dealt to me in the beginning so I can play the game. 
 
-Conversation: After playing initial bets, I want two cards dealt to me. The dealer will also have cards dealt into their hand. 
+Conversation: After placing initial bets, I want two cards dealt to me. The dealer will also have cards dealt into their hand. This will begin game, more cards can be dealt later on. If the initial cards add up to 21, the user wins the round. 
 
 Confirmation: When the user begins the game, they will place a bet and have two cards dealt to them. 
 
