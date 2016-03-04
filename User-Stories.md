@@ -1,10 +1,10 @@
 **Vas**
 
-Card: As a user, I want cards to be dealt to me when I choose so that I can reach 21. 
+Card: As a user, I want two cards dealt to me in the beginning so I can play the game. 
 
-Conversation: After placing a bet, the user will be decide to hit or stand. If the user decides to hit, then an additional card should be dealt to the user. The dealer will also have cards dealt into their hand. 
+Conversation: After playing initial bets, I want two cards dealt to me. The dealer will also have cards dealt into their hand. 
 
-Confirmation: When the user begins the game, they will place a bet and have two cards dealt to them. They can then decide if the risk of busting is worth the benefit they could gain from being dealt another card. If they want another card dealt to them, they click on hit. 
+Confirmation: When the user begins the game, they will place a bet and have two cards dealt to them. 
 
 **Trevor**
 
